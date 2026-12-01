@@ -17,7 +17,7 @@ Sportgymnasium Chemnitz
 
 ## Bedeutung der Bewegungsanalyse
 
-**Wozu?**
+**Wozu braucht man eine Bewegungsanalyse?**
 
 Ein Sportler muss die Bewegungen, die er für sportliche Erfolge benötigt, genau kennen.
 
